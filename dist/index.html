@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#182d41">
+<title>Neko Sushi • ซูชิแมวเหมียว</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="13" r="9"/><path d="M10 2h4m-2 5v6l4 2"/></symbol>
+<symbol id="bars" viewBox="0 0 24 24"><path stroke-width="5" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path d="M9 5 3 11l6 6M4 11h10q7 0 7 6v2"/></symbol>
+<symbol id="bell" viewBox="0 0 24 24"><path d="M2 18h20M4 15a8 8 0 0 1 16 0ZM10 4h4m-2 0v3"/></symbol>
+<symbol id="audio" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2ZM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
+</svg>
+<main>
+<header><div class="hud">
+<div class="logo"><img src="cat.webp" alt=""><b>Neko<span>Sushi</span></b></div>
+<div class="stats"><div><i class="coin">★</i><strong id="score">0</strong></div><div id="timer"><svg><use href="#clock"/></svg><strong id="time">1:00</strong></div></div>
+<button id="pause" aria-label="พักเกมและตั้งค่า"><svg><use href="#bars"/></svg></button>
+</div><div class="track"><div id="progress"></div></div></header>
+<section class="view"><div id="orders" aria-label="ออร์เดอร์"></div></section>
+<section class="counter">
+<div class="kitchen">
+<div id="bins"></div>
+<div class="work">
+<div id="board">
+<div id="plate"><div id="dish"></div></div>
+<div class="sticks"></div>
+</div>
+</div>
+<div id="hint" role="status"></div>
+<footer><button id="undo" aria-label="ย้อนกลับหนึ่งขั้น"><svg><use href="#back"/></svg></button>
+<button id="serve"><svg><use href="#bell"/></svg>เสิร์ฟ</button>
+<button id="sound" aria-label="เปิดปิดเสียง"><svg><use href="#audio"/></svg></button></footer>
+</div>
+</section>
+</main>
+<dialog id="menu"><img src="cat.webp" alt=""><h2></h2><p></p>
+<button id="resume">เล่นต่อ</button>
+<button id="restart">เริ่มรอบใหม่</button>
+<button id="practice">ฝึกแบบไม่จับเวลา</button></dialog>
+<script src="sound.js"></script>
+<script src="game.js"></script>
+</body></html>
