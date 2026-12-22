@@ -15,33 +15,31 @@
 <symbol id="bell" viewBox="0 0 24 24"><path d="M2 18h20M4 15a8 8 0 0 1 16 0ZM10 4h4m-2 0v3"/></symbol>
 <symbol id="audio" viewBox="0 0 24 24"><path d="M2 9h4l6-5v16l-6-5H2ZM16 9q3 3 0 6m3-9q6 6 0 12"/></symbol>
 </svg>
-<main>
+<svg class="defs"><filter id="isolate"><feComponentTransfer><feFuncA type="linear" slope="4" intercept="-2.7"/></feComponentTransfer></filter></svg>
+<section id="lobby"></section>
+<main id="game" hidden>
 <header><div class="hud">
-<div class="logo"><img src="cat.webp" alt=""><b>Neko<span>Sushi</span></b></div>
-<div class="stats"><div><i class="coin">★</i><strong id="score">0</strong></div><div id="timer"><svg><use href="#clock"/></svg><strong id="time">1:00</strong></div></div>
+<button id="level" aria-label="รายละเอียดด่าน"></button>
+<div class="stats"><div><i class="coin">★</i><strong id="score"></strong></div><div id="timer"><svg><use href="#clock"/></svg><strong id="time"></strong></div></div>
 <button id="pause" aria-label="พักเกมและตั้งค่า"><svg><use href="#bars"/></svg></button>
 </div><div class="track"><div id="progress"></div></div></header>
-<section class="view"><div id="orders" aria-label="ออร์เดอร์"></div></section>
-<section class="counter">
-<div class="kitchen">
+<section class="view"><div id="weather" aria-hidden="true"></div><div id="orders" aria-label="ออร์เดอร์"></div></section>
+<section class="counter"><div class="kitchen">
+<div id="recipe"></div>
 <div id="bins"></div>
-<div class="work">
-<div id="board">
-<div id="plate"><div id="dish"></div></div>
-<div class="sticks"></div>
-</div>
-</div>
+<div class="work"><div id="board"><div id="plate"><div id="dish"></div></div><div class="sticks"></div>
+<div id="action"></div><div id="meter" hidden><i></i></div></div></div>
 <div id="hint" role="status"></div>
 <footer><button id="undo" aria-label="ย้อนกลับหนึ่งขั้น"><svg><use href="#back"/></svg></button>
-<button id="serve"><svg><use href="#bell"/></svg>เสิร์ฟ</button>
+<button id="serve"></button>
 <button id="sound" aria-label="เปิดปิดเสียง"><svg><use href="#audio"/></svg></button></footer>
-</div>
-</section>
+</div></section>
 </main>
-<dialog id="menu"><img src="cat.webp" alt=""><h2></h2><p></p>
-<button id="resume">เล่นต่อ</button>
-<button id="restart">เริ่มรอบใหม่</button>
-<button id="practice">ฝึกแบบไม่จับเวลา</button></dialog>
+<dialog id="menu"></dialog>
 <script src="sound.js"></script>
+<script src="music.js"></script>
+<script src="recipes.js"></script>
+<script src="engine.js"></script>
+<script src="art.js"></script>
 <script src="game.js"></script>
 </body></html>
